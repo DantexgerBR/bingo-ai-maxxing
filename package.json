@@ -1,0 +1,10 @@
+{
+  "name": "bingo-ai-maxxing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sorteio de bingo da Twygo (tema AI MAXXING 2027): página estática + função de leitura de cartela por foto (OpenAI).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}
